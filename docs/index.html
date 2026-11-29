@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>QUB Essentials — Drivers & clean uninstalls for Windows</title>
+  <meta name="description" content="Free, open-source Windows utility. Scan for missing and outdated drivers, install the ones you choose from Windows Update, and uninstall programs completely — leftovers included.">
+  <meta property="og:title" content="QUB Essentials">
+  <meta property="og:description" content="Drivers current. Uninstalls complete. Free and open source for Windows 10 & 11.">
+  <meta property="og:image" content="https://qub-official.github.io/qub-essentials/assets/screen-overview.png">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0C0F14">
+  <link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="container nav__inner">
+    <a class="brand" href="#top" aria-label="QUB Essentials home">
+      <img src="assets/logo.svg" width="32" height="32" alt="">
+      <span><strong>QUB</strong> Essentials</span>
+    </a>
+    <nav class="nav__links" aria-label="Main">
+      <a href="#drivers">Drivers</a>
+      <a href="#uninstaller">Uninstaller</a>
+      <a href="#safety">Safety</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn--ghost btn--sm" href="https://github.com/qub-official/qub-essentials" rel="noopener">
+      <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38v-1.33c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.8.06 1.23.83 1.23.83.72 1.22 1.87.87 2.33.67.07-.52.28-.87.5-1.07-1.78-.2-3.65-.89-3.65-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.66 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/></svg>
+      GitHub
+    </a>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container">
+      <p class="eyebrow">Windows utility <span class="ko">· 윈도우 유틸리티</span></p>
+      <h1 class="hero__title">Drivers current.<br>Uninstalls <mark>complete.</mark></h1>
+      <p class="hero__lead">QUB Essentials scans your PC for missing and outdated drivers, lets you pick exactly which ones to install from Windows Update, and removes programs completely, including the files and registry entries they leave behind.</p>
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="https://github.com/qub-official/qub-essentials/releases/latest/download/QUBEssentials.exe">
+          <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M7.25 1h1.5v8.19l2.72-2.72 1.06 1.06L8 12.06 3.47 7.53l1.06-1.06 2.72 2.72V1ZM2 13.5h12V15H2v-1.5Z"/></svg>
+          Download for Windows
+        </a>
+        <a class="btn btn--ghost" href="https://github.com/qub-official/qub-essentials" rel="noopener">View source code</a>
+      </div>
+      <p class="hero__meta">Free &amp; open source (MIT) &nbsp;·&nbsp; Windows 10 / 11, 64-bit &nbsp;·&nbsp; Single 200 KB file, no installer</p>
+
+      <figure class="shot shot--hero">
+        <img src="assets/screen-overview.png" width="1280" height="800" alt="QUB Essentials overview screen showing device information and the Drivers and Uninstaller tools" fetchpriority="high">
+      </figure>
+    </div>
+  </section>
+
+  <!-- FACTS -->
+  <section class="facts" aria-label="Key facts">
+    <div class="container facts__grid">
+      <div><span class="facts__num">0</span><span class="facts__label">bytes of telemetry</span></div>
+      <div><span class="facts__num">6</span><span class="facts__label">places checked for leftovers</span></div>
+      <div><span class="facts__num">100%</span><span class="facts__label">Microsoft-signed drivers</span></div>
+      <div><span class="facts__num">MIT</span><span class="facts__label">licensed, free forever</span></div>
+    </div>
+  </section>
+
+  <!-- DRIVERS -->
+  <section class="feature" id="drivers">
+    <div class="container feature__grid">
+      <div class="feature__text">
+        <p class="eyebrow"><span class="num">01</span> Drivers <span class="ko">· 드라이버</span></p>
+        <h2>See what's missing.<br>Install only what you choose.</h2>
+        <p>One scan reads every device in your PC, checks Windows Update for newer drivers, and flags hardware that has no working driver at all.</p>
+        <ul class="ticks">
+          <li><strong>Available, Missing, Installed.</strong> Three clear lists, with installed and available versions side by side.</li>
+          <li><strong>You pick.</strong> Tick the drivers you want. Optional updates stay unticked unless you choose them.</li>
+          <li><strong>Straight from Microsoft.</strong> Downloads come through the official Windows Update Agent. No third-party driver sites.</li>
+          <li><strong>Restore point first.</strong> A system restore point is created before anything is installed.</li>
+        </ul>
+      </div>
+      <figure class="shot">
+        <img src="assets/screen-drivers.png" width="1280" height="800" loading="lazy" alt="Driver updates screen listing available driver updates with installed and new versions">
+      </figure>
+    </div>
+  </section>
+
+  <!-- UNINSTALLER -->
+  <section class="feature feature--alt" id="uninstaller">
+    <div class="container feature__grid feature__grid--rev">
+      <div class="feature__text">
+        <p class="eyebrow"><span class="num">02</span> Uninstaller <span class="ko">· 프로그램 제거</span></p>
+        <h2>Uninstall properly.<br>Leave nothing behind.</h2>
+        <p>Search, sort by size or install date, and remove any program. Its own uninstaller always runs first. QUB Essentials then finds what it left behind.</p>
+        <ul class="ticks">
+          <li><strong>Uninstall + clean junk.</strong> One tick also removes leftover folders and registry keys afterwards.</li>
+          <li><strong>Deep uninstall.</strong> Also checks services, scheduled tasks, Start menu and desktop shortcuts.</li>
+          <li><strong>Force remove.</strong> Clears out programs whose uninstaller is broken or missing.</li>
+        </ul>
+      </div>
+      <figure class="shot">
+        <img src="assets/screen-uninstaller.png" width="1280" height="800" loading="lazy" alt="Programs screen listing installed applications with Uninstall and Deep uninstall buttons">
+      </figure>
+    </div>
+  </section>
+
+  <!-- DEEP CLEAN -->
+  <section class="deep">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow"><span class="num">03</span> Deep clean <span class="ko">· 잔여 항목</span></p>
+        <h2>Every leftover, reviewed before it goes.</h2>
+        <p>Leftovers are labelled <span class="chip chip--safe">Safe</span> when they clearly belong to the program, and <span class="chip chip--review">Review</span> when you should check first. Nothing is deleted until you confirm.</p>
+      </div>
+
+      <figure class="shot shot--wide">
+        <img src="assets/screen-leftovers.png" width="1280" height="800" loading="lazy" alt="Leftovers dialog listing folders, shortcuts, registry keys, a service and a scheduled task left by a removed program">
+      </figure>
+
+      <div class="cards">
+        <article class="card"><h3>Program folders</h3><p>Install folders in Program Files and per-user program folders.</p></article>
+        <article class="card"><h3>App data</h3><p>Settings and caches in AppData Roaming, Local, LocalLow and ProgramData.</p></article>
+        <article class="card"><h3>Registry</h3><p>Keys under HKCU and HKLM Software, plus orphaned uninstall entries.</p></article>
+        <article class="card"><h3>Shortcuts</h3><p>Start menu folders and desktop shortcuts that point to the removed program.</p></article>
+        <article class="card"><h3>Services</h3><p>Background services that still point into the old install folder.</p></article>
+        <article class="card"><h3>Scheduled tasks</h3><p>Updaters and launchers registered in Task Scheduler.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SAFETY -->
+  <section class="safety" id="safety">
+    <div class="container">
+      <div class="section-head section-head--dark">
+        <p class="eyebrow"><span class="num">04</span> Safety <span class="ko">· 안전</span></p>
+        <h2>Careful by design.</h2>
+      </div>
+      <div class="safety__grid">
+        <div>
+          <h3>Restore points</h3>
+          <p>A Windows restore point is created before drivers are installed, so you can roll back if something goes wrong.</p>
+        </div>
+        <div>
+          <h3>Recycle Bin first</h3>
+          <p>Leftover files and folders go to the Recycle Bin by default. Restore them in one click if you change your mind.</p>
+        </div>
+        <div>
+          <h3>Registry backups</h3>
+          <p>Every registry key is exported to a .reg file before removal. Double-click the file to bring the key back.</p>
+        </div>
+        <div>
+          <h3>Strict matching</h3>
+          <p>Shared folders such as Microsoft or Common Files, and any folder another installed program still uses, are never proposed for deletion.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OPEN SOURCE -->
+  <section class="oss">
+    <div class="container oss__grid">
+      <div>
+        <p class="eyebrow">Open source <span class="ko">· 오픈 소스</span></p>
+        <h2>Read every line.<br>Build it yourself.</h2>
+        <p>QUB Essentials is MIT licensed. It builds with the C# compiler that already ships with Windows. No SDK, no Visual Studio, no package downloads.</p>
+        <a class="btn btn--ghost" href="https://github.com/qub-official/qub-essentials" rel="noopener">Browse the repository</a>
+      </div>
+      <pre class="code" aria-label="Build commands"><code><span class="c"># Get the source</span>
+git clone https://github.com/qub-official/qub-essentials
+cd qub-essentials
+
+<span class="c"># Build  →  dist\QUBEssentials.exe</span>
+build.bat</code></pre>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="faq" id="faq">
+    <div class="container faq__inner">
+      <div class="section-head">
+        <p class="eyebrow">FAQ <span class="ko">· 자주 묻는 질문</span></p>
+        <h2>Questions, answered.</h2>
+      </div>
+      <details>
+        <summary>Where do the drivers come from?</summary>
+        <p>From Microsoft's Windows Update catalog, through the Windows Update Agent built into Windows. These are the same signed drivers Windows Update would offer. QUB Essentials lists them clearly and lets you choose.</p>
+      </details>
+      <details>
+        <summary>Windows says "Windows protected your PC". Is that normal?</summary>
+        <p>Yes. New, unsigned open-source apps trigger SmartScreen until they have built up a reputation. Click <em>More info</em> → <em>Run anyway</em>. If you'd rather not, build the .exe yourself from the source code in under a minute.</p>
+      </details>
+      <details>
+        <summary>Why does it ask for administrator rights?</summary>
+        <p>Installing drivers, running uninstallers, creating restore points and cleaning system-wide registry keys all require administrator access in Windows.</p>
+      </details>
+      <details>
+        <summary>A device shows "Not on Windows Update". What now?</summary>
+        <p>Microsoft has no driver for that hardware ID. Click <em>Search online</em> next to it to look up the exact hardware ID, then get the driver from the device maker's website.</p>
+      </details>
+      <details>
+        <summary>Does it collect any data?</summary>
+        <p>No. There is no telemetry, no account and no analytics. The only network traffic is Windows Update itself, plus links you choose to open.</p>
+      </details>
+      <details>
+        <summary>Something was removed by mistake. Can I undo it?</summary>
+        <p>Files are in the Recycle Bin unless you turned that option off. Registry keys are backed up in <code>%LOCALAPPDATA%\QUB Essentials\Backups</code>. Double-click a .reg file to restore it.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <div class="container cta__inner">
+      <h2>A cleaner PC is <mark>one download</mark> away.</h2>
+      <div class="hero__actions">
+        <a class="btn btn--primary" href="https://github.com/qub-official/qub-essentials/releases/latest/download/QUBEssentials.exe">Download for Windows</a>
+        <a class="btn btn--ghost" href="https://github.com/qub-official/qub-essentials/releases" rel="noopener">All releases</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <a class="brand" href="#top">
+      <img src="assets/logo.svg" width="26" height="26" alt="">
+      <span><strong>QUB</strong> Essentials</span>
+    </a>
+    <p>© 2026 qub-official · Released under the MIT License · 정성으로 만들었습니다</p>
+    <nav aria-label="Footer">
+      <a href="https://github.com/qub-official/qub-essentials" rel="noopener">GitHub</a>
+      <a href="https://github.com/qub-official/qub-essentials/issues" rel="noopener">Report an issue</a>
+      <a href="https://github.com/qub-official/qub-essentials/blob/main/LICENSE" rel="noopener">License</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>
